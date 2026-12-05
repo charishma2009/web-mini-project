@@ -1,0 +1,310 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f8fbf8;
+  color: #183b36;
+}
+
+.header {
+  background-color: white;
+  padding: 20px 5%;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  color: #167c68;
+  font-size: 25px;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #183b36;
+  margin: 10px;
+}
+
+.nav-links a:hover {
+  color: #167c68;
+}
+
+.nav-button {
+  background-color: #167c68;
+  color: white;
+  padding: 12px 18px;
+  text-decoration: none;
+  border-radius: 5px;
+}
+
+.hero {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  padding: 70px 5%;
+  background-color: #eaf5ef;
+}
+
+.hero h1 {
+  font-size: 40px;
+  margin: 15px 0;
+}
+
+.hero h1 span,
+.about h2 span {
+  color: #167c68;
+}
+
+.hero-text {
+  max-width: 450px;
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+.eyebrow {
+  color: #167c68;
+  font-weight: bold;
+}
+
+.button {
+  display: inline-block;
+  background-color: #167c68;
+  color: white;
+  padding: 12px 20px;
+  text-decoration: none;
+  border-radius: 5px;
+  margin: 10px 5px 20px 0;
+}
+
+.light {
+  background-color: white;
+  color: #167c68;
+}
+
+.hero-art {
+  background-color: #cce9d9;
+  width: 350px;
+  height: 280px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 20px;
+  position: relative;
+}
+
+.hospital-building {
+  background-color: white;
+  padding: 35px;
+  text-align: center;
+  color: #167c68;
+  border-radius: 10px;
+}
+
+.medical-cross {
+  position: absolute;
+  top: 15px;
+  right: 25px;
+  font-size: 35px;
+  color: #167c68;
+}
+
+.stats {
+  display: flex;
+  justify-content: space-around;
+  padding: 30px;
+  text-align: center;
+  background-color: white;
+}
+
+.stats h2 {
+  color: #167c68;
+  margin-bottom: 8px;
+}
+
+.about {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  padding: 70px 8%;
+  gap: 40px;
+}
+
+.about-visual {
+  background-color: #cce9d9;
+  padding: 70px;
+  font-size: 55px;
+  color: #167c68;
+  text-align: center;
+  border-radius: 15px;
+}
+
+.about h2 {
+  margin: 15px 0;
+  font-size: 32px;
+}
+
+.about p {
+  margin: 15px 0;
+  line-height: 1.6;
+  max-width: 500px;
+}
+
+.about a {
+  color: #167c68;
+  font-weight: bold;
+}
+
+.departments,
+.doctors {
+  padding: 60px 5%;
+  text-align: center;
+}
+
+.departments {
+  background-color: #edf6f1;
+}
+
+.card-container {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+  margin-top: 30px;
+}
+
+.card {
+  background-color: white;
+  width: 280px;
+  padding: 30px 20px;
+  border-radius: 10px;
+  box-shadow: 0 3px 10px #cccccc;
+}
+
+.card h3 {
+  color: #167c68;
+  margin-bottom: 15px;
+}
+
+.card p {
+  line-height: 1.5;
+}
+
+.note {
+  margin-top: 25px;
+  font-size: 13px;
+}
+
+.appointment {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  gap: 30px;
+  padding: 60px 8%;
+  background-color: #eaf5ef;
+}
+
+.appointment p {
+  margin: 15px 0;
+}
+
+form {
+  background-color: white;
+  padding: 30px;
+  width: 400px;
+  border-radius: 10px;
+}
+
+form h2 {
+  margin-bottom: 20px;
+  color: #167c68;
+}
+
+label {
+  display: block;
+  margin-top: 12px;
+}
+
+input, select, textarea {
+  width: 100%;
+  padding: 12px;
+  margin-top: 8px;
+  border: 1px solid #cccccc;
+  border-radius: 5px;
+}
+
+button {
+  width: 100%;
+  padding: 12px;
+  margin-top: 15px;
+  background-color: #167c68;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #105b4c;
+}
+
+.contact {
+  text-align: center;
+  padding: 50px 20px;
+}
+
+.contact p {
+  margin: 15px;
+}
+
+footer {
+  background-color: #183b36;
+  color: white;
+  text-align: center;
+  padding: 25px;
+}
+
+footer h3 {
+  margin-bottom: 10px;
+}
+
+@media (max-width: 700px) {
+  .navbar,
+  .hero,
+  .about,
+  .appointment {
+    flex-direction: column;
+    gap: 25px;
+  }
+
+  .nav-links {
+    text-align: center;
+    line-height: 2.5;
+  }
+
+  .stats {
+    flex-wrap: wrap;
+    gap: 25px;
+  }
+
+  .hero h1 {
+    font-size: 30px;
+  }
+
+  form {
+    width: 100%;
+  }
+
+  .hero-art {
+    max-width: 100%;
+  }
+}
